@@ -4,12 +4,7 @@ This repository contains the currently released **Resonance + INTraJ** implement
 
 [Source code](https://github.com/11isnotavailable/INTraJ) · [ETH-UCY checkpoints on Hugging Face](https://huggingface.co/FhwuTrqr/INTraJ/tree/main/weights)
 
-At this stage, we only open-source the **Resonance backbone integration** of INTraJ.
-
-The other paradigms mentioned in the paper are **coming soon**:
-
-- `QCNet + INTraJ`
-- `DeMo + INTraJ`
+We open-source the **Resonance backbone integration** of INTraJ.
 
 ## Results
 
@@ -135,9 +130,3 @@ python main.py \
   --load ./logs/YOUR_EXPERIMENT_DIR \
   --K 20
 ```
-
-## Notes
-
-- This release currently focuses on the **Resonance + INTraJ** branch only.
-- `QCNet + INTraJ` and `DeMo + INTraJ` are not included in this repository yet.
-- For the broader Resonance upstream context, see the original upstream project separately.
