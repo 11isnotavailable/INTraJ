@@ -2,9 +2,7 @@
 
 This repository contains the currently released **Resonance + INTraJ** implementation.
 
-Repository link:
-
-- `https://github.com/11isnotavailable/INTraJ.git`
+[Source code](https://github.com/11isnotavailable/INTraJ) · [ETH-UCY checkpoints on Hugging Face](https://huggingface.co/FhwuTrqr/INTraJ/tree/main/weights)
 
 At this stage, we only open-source the **Resonance backbone integration** of INTraJ.
 
@@ -12,6 +10,13 @@ The other paradigms mentioned in the paper are **coming soon**:
 
 - `QCNet + INTraJ`
 - `DeMo + INTraJ`
+
+## Results from the paper
+
+| Method (ADE/FDE ↓) | ETH | Hotel | Univ | Zara1 | Zara2 | Average | SDD |
+|---|---|---|---|---|---|---|---|
+| Resonance (2025) | 0.23 / 0.35 | 0.10 / 0.15 | 0.24 / 0.41 | 0.17 / 0.29 | 0.13 / 0.22 | 0.17 / 0.28 | 6.27 / 10.02 |
+| **Ours (Resonance)** | **0.23 / 0.35** | **0.10 / 0.15** | **0.23 / 0.34** | **0.17 / 0.29** | 0.14 / **0.21** | **0.17 / 0.26** | **6.19 / 9.87** |
 
 ## What Is Included
 
