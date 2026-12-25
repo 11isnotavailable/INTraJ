@@ -11,7 +11,7 @@ The other paradigms mentioned in the paper are **coming soon**:
 - `QCNet + INTraJ`
 - `DeMo + INTraJ`
 
-## Results from the paper
+## Results
 
 | Method (ADE/FDE ↓) | ETH | Hotel | Univ | Zara1 | Zara2 | Average | SDD |
 |---|---|---|---|---|---|---|---|
